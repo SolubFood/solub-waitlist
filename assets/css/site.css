@@ -548,3 +548,13 @@ html:not(.js) .hf-cta { opacity: 1; }
 .orbit-thumb[aria-current="true"] { border-color: var(--pink); }
 .hf-box { box-shadow: 0 34px 40px -26px rgba(28,25,23,.6), 0 0 0 3px var(--pink); }
 @media (max-width: 899px) { .main-nav a { border-bottom-color: var(--pink); } .main-nav a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--pink); } }
+
+/* Wordmark: "SolubFood" in one word, the logo's colours (coral + pink "ub"), the logo's empanada stamp on the left */
+.site-logo.wordmark { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+.site-logo.wordmark::after { display: none; }
+.site-logo.wordmark span { font-weight: 900; font-size: 25px; letter-spacing: -.03em; color: var(--coral); line-height: 1; }
+.site-logo.wordmark i { font-style: normal; color: var(--pink); }
+.site-logo.wordmark .logo-mark { width: 46px; height: auto; flex: none; }
+.site-footer .site-logo.wordmark span { color: var(--cream); font-size: 30px; }
+.site-footer .site-logo.wordmark .logo-mark { width: 56px; }
+@media (max-width: 420px) { .site-logo.wordmark span { font-size: 21px; } .site-logo.wordmark .logo-mark { width: 38px; } }
