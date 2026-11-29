@@ -481,3 +481,50 @@ html:not(.js) .hf-cta { opacity: 1; }
 .hf-cta { position: relative; left: 50%; transform: translateX(-50%); width: max-content; max-width: min(92vw, 460px); margin: 14px 0 0; }
 @media (max-width: 899px) { .hf-cta { margin-left: 0; margin-right: 0; width: max-content; } }
 @media (min-width: 900px) { .hero-fridge { width: min(100%, 30vw, 380px); } }
+
+/* ---------- my-fridge.html: Make your fridge ----------
+   1 pick a chef (each chef is their own fridge) → 2 their sealed meals, with what you need to buy them →
+   3 your fridge fills up. Without JS everything is shown at once. */
+.mf-step-title { display: flex; align-items: center; gap: 10px; font-size: clamp(20px, 3vw, 26px); margin: 34px 0 14px; }
+.mf-step-title span { width: 32px; height: 32px; border-radius: 50%; background: var(--coral); color: #fff; font-size: 16px; display: grid; place-items: center; flex: none; }
+.mf-chefs { display: flex; flex-wrap: wrap; gap: 14px; }
+.mf-chef { display: flex; align-items: center; gap: 16px; text-align: left; font: inherit; color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 18px; padding: 14px 20px 14px 14px; cursor: pointer; max-width: 460px; width: 100%; transition: border-color .15s, box-shadow .15s; }
+.mf-chef:hover, .mf-chef[aria-expanded="true"] { border-color: var(--coral); box-shadow: 0 10px 24px -14px rgba(28,25,23,.45); }
+.mf-chef-fridge { position: relative; flex: none; width: 96px; height: 128px; border-radius: 12px; background: linear-gradient(100deg, #E74426, #EC5B3F 70%, #E14024); box-shadow: 0 10px 16px -10px rgba(28,25,23,.6); }
+.mf-chef-fridge .hf-polaroid { left: 12%; top: 12%; width: 62%; padding: 5% 5% 16%; }
+.mf-chef-handle { position: absolute; right: 9px; top: 30%; height: 34%; width: 5px; border-radius: 3px; background: #FFF6EA; }
+.mf-chef-text { display: grid; gap: 4px; justify-items: start; }
+.mf-chef-text b { font-size: 22px; font-weight: 900; letter-spacing: -.02em; }
+.mf-chef-text .chef-meta img { width: 20px; }
+.mf-open { font-weight: 800; color: var(--coral-d); margin-top: 4px; }
+.mf-layout { display: grid; gap: 24px; align-items: start; }
+@media (min-width: 960px) { .mf-layout { grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; } .mf-yours { position: sticky; top: calc(var(--header-h) + 16px); } }
+.js .mf-panel:not(.is-open) { display: none; }
+.mf-meal { display: grid; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin-top: 16px; }
+@media (min-width: 700px) { .mf-meal { grid-template-columns: 220px minmax(0, 1fr); gap: 24px; padding: 22px; } }
+.mf-pack { background: var(--cream); border-radius: 14px; padding: 16px; display: grid; place-items: center; }
+.mf-pack svg { width: 100%; max-width: 240px; height: auto; filter: drop-shadow(0 8px 8px rgba(28,25,23,.25)); }
+.mf-info .orbit-title { font-size: clamp(26px, 3.4vw, 34px); margin: 4px 0; }
+.mf-info .facts { margin: 12px 0; }
+.mf-buy { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 6px 0 4px; }
+.mf-qty { display: inline-flex; align-items: center; border: 1.5px solid var(--ink); border-radius: 999px; overflow: hidden; }
+.mf-qty output { min-width: 34px; text-align: center; font-weight: 900; font-variant-numeric: tabular-nums; }
+.mf-step { width: 44px; height: 44px; border: 0; background: none; font: inherit; font-size: 22px; font-weight: 700; cursor: pointer; color: var(--ink); }
+.mf-step:hover { background: var(--cream); }
+.mf-yours { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 4px 18px 20px; display: grid; gap: 12px; }
+.mf-yours .mf-step-title { margin-top: 16px; margin-bottom: 0; }
+.mf-mini { background: #D9391C; border-radius: 16px; padding: 7px; }
+.mf-mini-inside { min-height: 150px; border-radius: 11px; background: linear-gradient(#FFFDF8, #ECE3D5); padding: 10px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; align-content: start; }
+.mf-mini-inside svg { width: 100%; height: auto; animation: mf-drop .35s ease-out; }
+@keyframes mf-drop { from { transform: translateY(-10px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .mf-mini-inside svg { animation: none; } }
+.mf-total { font-weight: 800; }
+.mf-total b { color: var(--coral); font-size: 26px; }
+.mf-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; font-weight: 700; }
+.mf-yours .btn { width: 100%; }
+.mf-clear { background: none; border: 0; font: inherit; font-size: 14px; cursor: pointer; justify-self: start; color: var(--ink-2); }
+.mf-bar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 90; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--ink); color: var(--paper); text-decoration: none; border-radius: 14px; padding: 14px 18px; font-weight: 800; box-shadow: 0 10px 24px rgba(28,25,23,.35); }
+.mf-bar b { color: #F08A73; font-size: 20px; }
+.mf-bar[hidden] { display: none; }
+@media (min-width: 960px) { .mf-bar { display: none; } }
+@media (max-width: 959px) { #makeFridge { padding-bottom: 96px; } }

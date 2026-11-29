@@ -15,5 +15,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://solubfood.com/my-fridge.html</loc></url>
   <url><loc>https://solubfood.com/about.html</loc></url>
 </urlset>

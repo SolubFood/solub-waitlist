@@ -444,3 +444,68 @@ wireForm('chefForm', 'chefDone', function () { track('apply_submitted'); });
     setTimeout(open, 250);
   });
 })();
+
+/* ---------- my-fridge.html: Make your fridge ----------
+   Open a chef's fridge, add their meals to yours. Kept in this browser only (a convenience: orders open March 2027)
+   and sent with the founding-number reservation as "my_fridge", so we learn what people want first. */
+var FRIDGE_KEY = 'solub_my_fridge';
+function readMyFridge() { try { return JSON.parse(localStorage.getItem(FRIDGE_KEY) || '{}') || {}; } catch (err) { return {}; } }
+(function makeFridge() {
+  var root = document.getElementById('makeFridge');
+  if (!root) return;
+  var state = readMyFridge();
+  var names = {};
+  root.querySelectorAll('[data-add]').forEach(function (b) { names[b.getAttribute('data-add')] = b.getAttribute('data-name'); });
+  var mini = document.getElementById('mfMini');
+  var list = document.getElementById('mfList');
+  function save() { try { localStorage.setItem(FRIDGE_KEY, JSON.stringify(state)); } catch (err) {} }
+  function render() {
+    var total = 0, items = [], packs = '';
+    Object.keys(state).forEach(function (k) {
+      var n = state[k] || 0;
+      if (!n) return;
+      total += n;
+      items.push('<li>' + n + ' × ' + (names[k] || k) + '</li>');
+      var svg = root.querySelector('#meal-' + k + ' .mf-pack svg');
+      for (var i = 0; i < n; i++) packs += svg ? svg.outerHTML : '';
+    });
+    root.querySelectorAll('[data-qty]').forEach(function (o) { o.textContent = state[o.getAttribute('data-qty')] || 0; });
+    root.querySelectorAll('[data-fridge-total]').forEach(function (b) { b.textContent = total; });
+    if (list) list.innerHTML = items.length ? items.join('') : '<li class="note">Empty for now. Add meals from a chef\'s fridge.</li>';
+    if (mini) mini.innerHTML = packs;
+    var bar = document.getElementById('mfBar');
+    if (bar) bar.hidden = total === 0;
+  }
+  root.querySelectorAll('[data-open-chef]').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      var panel = document.getElementById(b.getAttribute('aria-controls'));
+      var open = !panel.classList.contains('is-open');
+      panel.classList.toggle('is-open', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open && e.isTrusted) {
+        track('fridge_chef_open', { chef: b.getAttribute('data-open-chef') });
+        panel.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  root.addEventListener('click', function (e) {
+    var add = e.target.closest('[data-add]'), rem = e.target.closest('[data-remove]');
+    if (add) { var k = add.getAttribute('data-add'); state[k] = Math.min(20, (state[k] || 0) + 1); track('fridge_add', { meal: k }); }
+    else if (rem) { var r = rem.getAttribute('data-remove'); state[r] = Math.max(0, (state[r] || 0) - 1); }
+    else return;
+    save(); render();
+  });
+  var clear = document.getElementById('mfClear');
+  if (clear) clear.addEventListener('click', function () { state = {}; save(); render(); });
+  // came from the hero: open the founding chef's fridge straight away
+  var first = root.querySelector('[data-open-chef]');
+  if (first && root.querySelectorAll('[data-open-chef]').length === 1) first.click();
+  render();
+})();
+// the fridge the person made travels with the founding-number reservation
+(function fridgeIntoForm() {
+  var input = document.querySelector('#waitlistForm input[name="my_fridge"]');
+  if (!input) return;
+  var s = readMyFridge();
+  input.value = Object.keys(s).filter(function (k) { return s[k] > 0; }).map(function (k) { return k + ' x' + s[k]; }).join(', ');
+})();
