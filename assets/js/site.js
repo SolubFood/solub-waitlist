@@ -39,7 +39,7 @@ var footerYear = document.getElementById('footerYear');
 if (footerYear) footerYear.textContent = new Date().getFullYear();
 
 /* ---------- Hero A/B test ----------
-   ?v=time → "Your week, sorted."   ?v=emotion → "Food from your country, ready in your fridge."
+   ?v=time → "Your memory, always in a fridge."   ?v=emotion → "Food from your country, ready in your fridge."
    The <head> script picks the version before the page paints (link > remembered > 50/50) and stores it;
    here we only read it, so every signup and event says which version the person saw. */
 var heroVariant = document.documentElement.getAttribute('data-v') || 'time';
@@ -219,12 +219,12 @@ wireForm('chefForm', 'chefDone', function () { track('apply_submitted'); });
   window.addEventListener('pagehide', send);
 })();
 
-/* ---------- Mi refri (sketch) ----------
+/* ---------- My fridge (sketch) ----------
    A virtual copy of the real fridge. Meals arrive in the freezer; move one to the fridge to thaw
    (eat within 24 h); "Scan & eat" takes it out and stamps its country in the passport.
    Demo data only: these are the founding chef's plates, until real orders exist. */
-(function miRefri() {
-  var root = document.getElementById('miRefri');
+(function myFridge() {
+  var root = document.getElementById('myFridge');
   if (!root) return;
   var START = [
     { id: 1, name: 'Pastel de Choclo', chef: 'Benjamín Arévalo', country: 'Chile', flag: 'cl', zone: 'freezer' },
@@ -292,7 +292,7 @@ wireForm('chefForm', 'chefDone', function () { track('apply_submitted'); });
   });
   function setOpen(open) {
     root.classList.toggle('is-open', open);
-    if (toggle) { toggle.textContent = open ? 'Close Mi refri' : 'Open Mi refri'; toggle.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    if (toggle) { toggle.textContent = open ? 'Close My fridge' : 'Open My fridge'; toggle.setAttribute('aria-expanded', open ? 'true' : 'false'); }
   }
   openBtns.forEach(function (d) { d.addEventListener('click', function () { setOpen(true); }); });
   if (toggle) toggle.addEventListener('click', function () { setOpen(!root.classList.contains('is-open')); });

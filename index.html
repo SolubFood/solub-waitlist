@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formsubmit.co https://plausible.io; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none';">
-<title>SolubFood — Your week, sorted.</title>
+<title>SolubFood — Your memory, always in a fridge.</title>
 <meta name="description" content="Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge. Gold Coast · No subscription.">
-<meta property="og:title" content="SolubFood — Your week, sorted.">
+<meta property="og:title" content="SolubFood — Your memory, always in a fridge.">
 <meta property="og:description" content="Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge. Gold Coast · No subscription.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://solubfood.com/">
@@ -40,7 +40,7 @@
 <header class="site-header">
   <div class="wrap header-row">
     <a href="index.html" class="site-logo" aria-label="SolubFood, home">Solub<i>Food</i></a>
-    <nav class="main-nav" id="mainNav" aria-label="Main"><a href="#how">How it works</a><a href="#fridge">Mi refri</a><a href="kitchen.html">Chefs</a><a href="join.html">Cook with us</a><a href="#faq">FAQ</a></nav>
+    <nav class="main-nav" id="mainNav" aria-label="Main"><a href="#how">How it works</a><a href="#fridge">My fridge</a><a href="kitchen.html">Chefs</a><a href="join.html">Cook with us</a><a href="#faq">FAQ</a></nav>
     <a href="#waitlist" class="btn btn-primary btn-sm header-cta" data-track="reserve_click" data-where="header"><span class="cta-long">Reserve your number</span><span class="cta-short">Reserve</span></a>
     <button type="button" class="nav-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
       <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -55,8 +55,8 @@
 <section id="top" class="hero">
   <div class="wrap hero-row">
     <div class="hero-intro">
-      <h1><span data-variant="time">Your week, <em>sorted.</em></span><span data-variant="emotion">Food from your country, <em>ready in your fridge.</em></span></h1>
-      <p class="lead"><span data-variant="time">Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge.</span><span data-variant="emotion">Frozen meals cooked by real chefs, each with the story of where it comes from. Your week, sorted.</span></p>
+      <h1><span data-variant="time">Your memory, <em>always in a fridge.</em></span><span data-variant="emotion">Food from your country, <em>ready in your fridge.</em></span></h1>
+      <p class="lead"><span data-variant="time">Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge.</span><span data-variant="emotion">Frozen meals cooked by real chefs, each with the story of where it comes from. Your memory, always in a fridge.</span></p>
       <div class="hero-actions">
         <a href="#waitlist" class="btn btn-primary" data-track="reserve_click" data-where="hero">Reserve your founding number</a>
         <a href="#how" class="text-link">How it works ↓</a>
@@ -93,26 +93,26 @@
   </div>
 </section>
 
-<!-- ============================ MI REFRI ============================
+<!-- ============================ MY FRIDGE ============================
      Sketch of the component: the coral fridge opens (freezer on top, fridge below), with the passport beside it.
      Demo data only (the founding chef's plates); the real one opens with the first order. -->
 <section id="fridge" class="band band-cream">
   <div class="wrap">
-    <div class="eyebrow">Mi refri</div>
+    <div class="eyebrow">My fridge</div>
     <h2 class="sec-title">Your fridge, <em>mirrored.</em></h2>
-    <p class="lead">Mi refri is a virtual copy of your real fridge. Meals appear when they arrive and disappear when you scan them to eat. See what's left, how fast you eat, and every country you've tried in your passport. Fill it again whenever you want.</p>
+    <p class="lead">My fridge is a virtual copy of your real fridge. Meals appear when they arrive and disappear when you scan them to eat. See what's left, how fast you eat, and every country you've tried in your passport. Fill it again whenever you want.</p>
     <div class="fridge-row">
-      <div class="fridge" id="miRefri">
+      <div class="fridge" id="myFridge">
         <div class="fridge-body">
           <div class="fridge-comp fridge-freezer">
             <div class="fridge-inside" data-zone="freezer" aria-live="polite"><p class="fridge-empty">Meals appear here when they arrive.</p></div>
             <span class="fridge-label">Freezer</span>
-            <button type="button" class="fridge-door" aria-label="Open Mi refri"><span>Freezer</span></button>
+            <button type="button" class="fridge-door" aria-label="Open My fridge"><span>Freezer</span></button>
           </div>
           <div class="fridge-comp fridge-main">
             <div class="fridge-inside" data-zone="fridge" aria-live="polite"><p class="fridge-empty">Thawed meals wait here.</p></div>
             <span class="fridge-label">Fridge · eat within 24 h</span>
-            <button type="button" class="fridge-door" aria-label="Open Mi refri"><span>Mi refri</span><b class="fridge-logo">SolubFood</b></button>
+            <button type="button" class="fridge-door" aria-label="Open My fridge"><span>My fridge</span><b class="fridge-logo">SolubFood</b></button>
           </div>
         </div>
       </div>
@@ -128,10 +128,10 @@
           <div class="stamps" id="passportStamps"><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div></div>
         </div>
         <div class="fridge-actions">
-          <button type="button" class="btn btn-ghost btn-sm" id="fridgeToggle" aria-controls="miRefri" aria-expanded="false">Open Mi refri</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="fridgeToggle" aria-controls="myFridge" aria-expanded="false">Open My fridge</button>
           <button type="button" class="btn btn-ghost btn-sm" id="fridgeRefill">Fill it again</button>
         </div>
-        <p class="note">Demo: try "Move to fridge" and "Scan &amp; eat". Your own Mi refri opens with your first order.</p>
+        <p class="note">Demo: try "Move to fridge" and "Scan &amp; eat". Your own My fridge opens with your first order.</p>
       </div>
     </div>
   </div>
@@ -337,7 +337,7 @@
     <div class="footer-grid">
       <div>
         <a href="index.html" class="site-logo" aria-label="SolubFood, home">Solub<i>Food</i></a>
-        <p class="footer-tag">Your week, sorted. Food from your country, ready in your fridge.</p>
+        <p class="footer-tag">Your memory, always in a fridge.</p>
       </div>
       <nav class="footer-col" aria-label="Footer">
         <div class="title">Explore</div>
