@@ -558,3 +558,4 @@ html:not(.js) .hf-cta { opacity: 1; }
 .site-footer .site-logo.wordmark span { color: var(--cream); font-size: 30px; }
 .site-footer .site-logo.wordmark .logo-mark { width: 56px; }
 @media (max-width: 420px) { .site-logo.wordmark span { font-size: 21px; } .site-logo.wordmark .logo-mark { width: 38px; } }
+@media (max-width: 360px) { .header-row { gap: 8px; } .site-logo.wordmark { gap: 5px; } .site-logo.wordmark span { font-size: 18px; } .site-logo.wordmark .logo-mark { width: 30px; } .header-cta { padding: 0 11px; } }
