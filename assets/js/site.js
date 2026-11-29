@@ -420,3 +420,27 @@ wireForm('chefForm', 'chefDone', function () { track('apply_submitted'); });
   show(0);
   layout();
 })();
+
+/* ---------- Hero fridge: opens by itself on arrival ----------
+   Starts as soon as the fridge is on screen (right away on load for nearly everyone), once.
+   "Open it again" closes it instantly and replays the 3-second opening. */
+(function heroFridge() {
+  var el = document.getElementById('heroFridge');
+  if (!el) return;
+  function open() { requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add('is-open'); }); }); }
+  if (reduceMotion || !('IntersectionObserver' in window)) { el.classList.add('is-open'); }
+  else {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); setTimeout(open, 150); }
+    }, { threshold: .35 });
+    io.observe(el);
+  }
+  var replay = document.getElementById('heroFridgeReplay');
+  if (replay) replay.addEventListener('click', function () {
+    el.classList.add('no-anim');
+    el.classList.remove('is-open');
+    void el.offsetWidth;
+    el.classList.remove('no-anim');
+    setTimeout(open, 250);
+  });
+})();
