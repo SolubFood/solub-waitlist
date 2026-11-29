@@ -528,3 +528,8 @@ html:not(.js) .hf-cta { opacity: 1; }
 .mf-bar[hidden] { display: none; }
 @media (min-width: 960px) { .mf-bar { display: none; } }
 @media (max-width: 959px) { #makeFridge { padding-bottom: 96px; } }
+
+/* Official logo (image) in the header and footer */
+.site-logo:has(img)::after { display: none; }
+.site-logo img { width: 52px; height: 52px; }
+.site-footer .site-logo img { width: 72px; height: 72px; }
