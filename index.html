@@ -4,629 +4,359 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formsubmit.co https://plausible.io; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none';">
-<title>SolubFood — Latin America: more than people.</title>
-<meta name="description" content="SolubFood brings Latin American food and culture to the Gold Coast: home-style food from local Latin cooks, stories filmed where they're lived, and Latin nights. Join the waitlist free.">
-<meta property="og:title" content="SolubFood — Latin America: more than people.">
-<meta property="og:description" content="Latin American food and culture on the Gold Coast, told by the people who live it.">
+<title>SolubFood — Your week, sorted.</title>
+<meta name="description" content="Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge. Gold Coast · No subscription.">
+<meta property="og:title" content="SolubFood — Your week, sorted.">
+<meta property="og:description" content="Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge. Gold Coast · No subscription.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://solubfood.com/">
 <meta name="google-site-verification" content="ZIfBgz4Ohe4am5wnDQGKJKTBfGDkd8l4YmU6oRO9zCY" />
-<meta name="theme-color" content="#E74426">
+<meta name="theme-color" content="#FBF8F3">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- One type family for the whole site: Archivo (variable width + weight). Variety comes from width, weight, colour and paper, never from a second font. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="canonical" href="https://solubfood.com/">
+<script>(function(){var d=document.documentElement,k='solub_v',v=new URLSearchParams(location.search).get('v');d.classList.add('js');try{if(v!=='time'&&v!=='emotion')v=localStorage.getItem(k);if(v!=='time'&&v!=='emotion')v=Math.random()<.5?'time':'emotion';if(v)localStorage.setItem(k,v)}catch(e){if(v!=='time'&&v!=='emotion')v='time'}if(v)d.setAttribute('data-v',v)})();</script>
+
 </head>
 <body>
-<script>document.documentElement.classList.add('js');</script>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<div class="cookie-banner paper p-ink" id="cookieBanner" role="dialog" aria-label="Cookie notice" hidden>
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie notice" hidden>
   <p>We use analytics to see where visitors come from. <a href="privacy.html">Privacy Policy</a></p>
   <div class="cookie-banner-actions">
-    <button type="button" class="btn btn-beige btn-sm" id="cookieDecline">Decline</button>
-    <button type="button" class="btn btn-pink btn-sm" id="cookieAccept">Accept</button>
+    <button type="button" class="btn btn-ghost btn-sm" id="cookieDecline">Decline</button>
+    <button type="button" class="btn btn-light btn-sm" id="cookieAccept">Accept</button>
   </div>
 </div>
 
+<!-- Logo: a neutral SolubFood wordmark (sketch). The empanada logo is retired: the brand doesn't represent one culture.
+     The culture lives on the plate, the label and the QR. Favicons still use the old mark until the new logo exists. -->
 <header class="site-header">
   <div class="wrap header-row">
-    <a href="#top" class="site-logo" aria-label="SolubFood, home"><img src="assets/img/solubfood-logo.svg" alt="SolubFood" width="52" height="52"></a>
-    <nav class="main-nav" id="mainNav" aria-label="Main">
-      <a href="kitchen.html">Kitchen</a>
-      <a href="#culture">Culture</a>
-      <a href="#events">Events</a>
-      <a href="join.html">Join Us</a>
-      <a href="#vision">Our Vision</a>
-    </nav>
-    <a href="#waitlist" class="btn btn-pink header-cta tape">Join the Waitlist</a>
+    <a href="index.html" class="site-logo" aria-label="SolubFood, home">Solub<i>Food</i></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main"><a href="#how">How it works</a><a href="#fridge">Mi refri</a><a href="kitchen.html">Chefs</a><a href="join.html">Cook with us</a><a href="#faq">FAQ</a></nav>
+    <a href="#waitlist" class="btn btn-primary btn-sm header-cta" data-track="reserve_click" data-where="header"><span class="cta-long">Reserve your number</span><span class="cta-short">Reserve</span></a>
     <button type="button" class="nav-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
-      <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
 </header>
 
 <main id="main">
 
-<!-- ============================ HERO ============================ -->
+<!-- ============================ HERO (A/B: ?v=time | ?v=emotion) ============================ -->
 <section id="top" class="hero">
   <div class="wrap hero-row">
-  <div class="hero-intro" id="heroIntro">
-      <h1 class="reveal" style="--i:0">
-        <span class="sr-only">Latin America: more than people.</span>
-        <span class="hero-kicker paper p-ink tape-l" aria-hidden="true">Latin America:</span>
-        <span class="cut-title" aria-hidden="true">
-          <span class="w"><span class="l k1">M</span><span class="l k2">o</span><span class="l k3">r</span><span class="l k4">e</span></span>
-          <span class="w"><span class="l k5">t</span><span class="l k4">h</span><span class="l k6">a</span><span class="l k2">n</span></span>
-          <span class="w"><span class="l k3">p</span><span class="l k1">e</span><span class="l k7">o</span><span class="l k4">p</span><span class="l k6">l</span><span class="l k2">e</span><span class="l k5">.</span></span>
-        </span>
-      </h1>
-      <div class="reveal" style="--i:1"><p class="hero-desc paper p-ink cut-2">One ocean between us. Latin American food and culture, brought to the Gold Coast by the people who live it.</p></div>
-      <div class="hero-actions reveal" style="--i:2">
-        <a href="#waitlist" class="btn btn-pink">Join the waitlist (free)</a>
-        <a href="kitchen.html" class="btn btn-beige">Meet the Kitchen</a>
+    <div class="hero-intro">
+      <h1><span data-variant="time">Your week, <em>sorted.</em></span><span data-variant="emotion">Food from your country, <em>ready in your fridge.</em></span></h1>
+      <p class="lead"><span data-variant="time">Frozen meals cooked by real chefs, each with the story of where it comes from. Food from your country, ready in your fridge.</span><span data-variant="emotion">Frozen meals cooked by real chefs, each with the story of where it comes from. Your week, sorted.</span></p>
+      <div class="hero-actions">
+        <a href="#waitlist" class="btn btn-primary" data-track="reserve_click" data-where="hero">Reserve your founding number</a>
+        <a href="#how" class="text-link">How it works ↓</a>
       </div>
-      <div class="reveal" style="--i:3"><p class="hero-fine paper p-beige cut-4"><strong>Founding Members:</strong> the first 250 people to join taste our food first and get free invites to our Latin tasting nights.</p></div>
-  </div>
-  <!-- 3-second loop that plays by itself: the chef's hat, truck, plate and mascot ride the belts into the home.
-       Pauses off screen and stays still for reduced motion. Icons are first sketches; the mascot is a placeholder. -->
-  <figure class="loop paper p-beige tape" id="homeLoop" aria-label="From our Latin cooks to your home">
-    <svg class="loop-svg" viewBox="0 0 400 400" role="img" aria-labelledby="loopTitle">
-      <title id="loopTitle">A chef's hat, a delivery truck, a plate of food and our mascot ride conveyor belts from four directions into a home in the centre.</title>
-      <defs>
-        <filter id="ps" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="2.4" flood-color="#1A1714" flood-opacity=".3"/></filter>
-      </defs>
-      <g filter="url(#ps)">
-        <rect class="belt" x="174" y="8" width="52" height="150" rx="9"/>
-        <rect class="belt" x="174" y="242" width="52" height="150" rx="9"/>
-        <rect class="belt" x="8" y="174" width="150" height="52" rx="9"/>
-        <rect class="belt" x="242" y="174" width="150" height="52" rx="9"/>
-      </g>
-      <path class="flow" d="M200 14 V150"/>
-      <path class="flow" d="M200 386 V250"/>
-      <path class="flow" d="M14 200 H150"/>
-      <path class="flow" d="M386 200 H250"/>
-      <path class="chev" d="M190 34 l10 10 l10 -10"/>
-      <path class="chev" d="M190 366 l10 -10 l10 10"/>
-      <path class="chev" d="M34 190 l10 10 l-10 10"/>
-      <path class="chev" d="M366 190 l-10 10 l10 10"/>
-
-      <g class="burst" aria-hidden="true">
-        <line x1="138" y1="138" x2="126" y2="126"/><line x1="262" y1="138" x2="274" y2="126"/>
-        <line x1="138" y1="268" x2="126" y2="280"/><line x1="262" y1="268" x2="274" y2="280"/>
-      </g>
-
-      <!-- home -->
-      <g class="home" filter="url(#ps)">
-        <rect x="226" y="146" width="14" height="30" fill="#1A1714"/>
-        <path d="M140 200 L200 142 L260 200 Z" fill="#1A1714" stroke="#1A1714" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M154 196 L246 194 L248 262 L152 264 Z" fill="#E74426" stroke="#1A1714" stroke-width="3" stroke-linejoin="round"/>
-        <rect x="188" y="222" width="26" height="41" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-        <circle cx="208" cy="243" r="2.4" fill="#1A1714"/>
-        <rect x="164" y="208" width="18" height="18" fill="#E688B7" stroke="#1A1714" stroke-width="3"/>
-        <rect x="220" y="208" width="18" height="18" fill="#E688B7" stroke="#1A1714" stroke-width="3"/>
-      </g>
-
-      <!-- top: chef's hat -->
-      <g class="it" style="--dx:0; --dy:1">
-        <g filter="url(#ps)">
-          <circle cx="186" cy="94" r="14" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <circle cx="214" cy="94" r="14" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <circle cx="200" cy="84" r="17" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <rect x="184" y="98" width="32" height="20" rx="3" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <path d="M192 104 v8 M200 104 v8 M208 104 v8" stroke="#E688B7" stroke-width="2.5" stroke-linecap="round"/>
-        </g>
-      </g>
-
-      <!-- left: delivery truck -->
-      <g class="it" style="--dx:1; --dy:0">
-        <g filter="url(#ps)">
-          <rect x="70" y="182" width="38" height="28" rx="3" fill="#E688B7" stroke="#1A1714" stroke-width="3"/>
-          <path d="M108 190 h12 l8 9 v11 h-20 Z" fill="#E74426" stroke="#1A1714" stroke-width="3" stroke-linejoin="round"/>
-          <rect x="111" y="193" width="8" height="7" fill="#F6E9D7"/>
-          <circle cx="82" cy="212" r="6.5" fill="#1A1714"/><circle cx="82" cy="212" r="2.4" fill="#F6E9D7"/>
-          <circle cx="118" cy="212" r="6.5" fill="#1A1714"/><circle cx="118" cy="212" r="2.4" fill="#F6E9D7"/>
-        </g>
-      </g>
-
-      <!-- right: plate with an empanada -->
-      <g class="it" style="--dx:-1; --dy:0">
-        <g filter="url(#ps)">
-          <ellipse cx="300" cy="204" rx="30" ry="22" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <ellipse cx="300" cy="204" rx="20" ry="14" fill="none" stroke="#E688B7" stroke-width="2.5"/>
-          <path d="M283 207 Q300 182 317 207 Z" fill="#E74426" stroke="#1A1714" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M287 205 l3 -3 M293 199 l3 -3 M302 196 l3 2 M309 200 l3 3" stroke="#F6E9D7" stroke-width="2" stroke-linecap="round"/>
-        </g>
-      </g>
-
-      <!-- bottom: placeholder mascot with glasses -->
-      <g class="it" style="--dx:0; --dy:-1">
-        <g filter="url(#ps)">
-          <path d="M176 318 Q172 280 200 276 Q228 280 224 318 Q200 326 176 318 Z" fill="#E688B7" stroke="#1A1714" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="191" cy="296" r="8" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <circle cx="209" cy="296" r="8" fill="#F6E9D7" stroke="#1A1714" stroke-width="3"/>
-          <path d="M199 296 h2" stroke="#1A1714" stroke-width="3"/>
-          <circle cx="192" cy="297" r="2.6" fill="#1A1714"/><circle cx="210" cy="297" r="2.6" fill="#1A1714"/>
-          <path d="M193 309 Q200 314 207 309" fill="none" stroke="#1A1714" stroke-width="2.6" stroke-linecap="round"/>
-        </g>
-      </g>
-    </svg>
-    <figcaption>From our Latin cooks to your home.<small>[Sketch: icons and mascot are placeholders]</small></figcaption>
-  </figure>
+      <p class="hero-small"><span>Gold Coast</span><span>No subscription</span><span>Delivered frozen</span></p>
+    </div>
+    <div class="ph hero-media" role="img" aria-label="Photo placeholder">[Photo: a week of SolubFood meals in a real fridge]</div>
   </div>
 </section>
 
-<!-- torn paper: rojo ají → rosa strip → Shop (masa) -->
-<div class="edge" style="--from: var(--red); --mid: var(--pink); --to: var(--beige);" aria-hidden="true">
-  <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
-    <path class="e-mid" d="M0 30 L60 36 L130 22 L210 38 L290 25 L380 40 L450 24 L540 35 L620 20 L700 37 L790 26 L860 39 L950 22 L1030 35 L1110 24 L1200 32 V100 H0 Z"/>
-    <path class="e-to" d="M0 58 L80 50 L150 63 L240 51 L320 66 L400 53 L490 62 L570 49 L660 64 L740 52 L830 61 L910 48 L1000 63 L1080 51 L1150 60 L1200 53 V100 H0 Z"/>
-  </svg>
-</div>
+<!-- ============================ THE PROBLEM ============================ -->
+<section id="problem" class="problem band band-cream">
+  <div class="wrap">
+    <div class="eyebrow">Sound familiar?</div>
+    <h2 class="sec-title">You get home at 9pm. Your fridge has a lemon and a sauce.</h2>
+    <ul class="problem-list">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18"/></svg>Cooking takes time you don't have.</li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18l-2 12H5zM9 10v4M15 10v4"/></svg>Delivery costs more than it should.</li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3zM9 20v-6h6v6"/></svg>And nothing tastes like home.</li>
+    </ul>
+  </div>
+</section>
 
-<!-- ============================ SHOP (home: sell the idea) ============================
-     The five dishes on an orbit: scroll (or use the arrows, thumbnails, keys or a swipe) and the plates swing round.
-     Plates are hand-drawn sketches (assets/img/dishes/) until real photos exist. The full menu lives on kitchen.html#menu.
-     Data from Receta SolubFood + Envases SolubFood (Nov 2026). Protein/energy are estimates (marked *),
-     ingredients and allergens are drafts, prices are not set yet: [TBC]. No orders or checkout.
-     Without JS, or with reduced motion, nothing is pinned: all five dishes are listed one after another. -->
-<section id="shop" class="shop orbit band" aria-roledescription="carousel" aria-labelledby="shopTitle">
-  <div class="orbit-pin">
-    <div class="orbit-stage">
-      <div class="wrap orbit-grid">
-        <div class="orbit-head">
-          <div class="eyebrow">Shop · Coming soon</div>
-          <h2 class="sec-title" id="shopTitle">
-            <span class="strip paper p-ink tape-l" style="--rot:-1.2deg">Real Latin food,</span>
-            <span class="strip paper p-pink cut-2" style="--rot:1deg">ready in 4 minutes.</span>
-          </h2>
+<!-- ============================ HOW IT WORKS ============================ -->
+<section id="how" class="band">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2 class="sec-title">Three steps. <em>No subscription.</em></h2>
+    <ol class="steps">
+      <li class="step"><div class="step-num">1</div><h3>Pick your meals.</h3><p>Every plate is cooked by a chef with their own story.</p></li>
+      <li class="step"><div class="step-num">2</div><h3>Fill your fridge.</h3><p>We deliver frozen, in your area, on a fixed day.</p></li>
+      <li class="step"><div class="step-num">3</div><h3>Scan and eat.</h3><p>Scan the QR on the label to heat it and read the story behind the plate.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ MI REFRI ============================
+     Sketch of the component: the coral fridge opens (freezer on top, fridge below), with the passport beside it.
+     Demo data only (the founding chef's plates); the real one opens with the first order. -->
+<section id="fridge" class="band band-cream">
+  <div class="wrap">
+    <div class="eyebrow">Mi refri</div>
+    <h2 class="sec-title">Your fridge, <em>mirrored.</em></h2>
+    <p class="lead">Mi refri is a virtual copy of your real fridge. Meals appear when they arrive and disappear when you scan them to eat. See what's left, how fast you eat, and every country you've tried in your passport. Fill it again whenever you want.</p>
+    <div class="fridge-row">
+      <div class="fridge" id="miRefri">
+        <div class="fridge-body">
+          <div class="fridge-comp fridge-freezer">
+            <div class="fridge-inside" data-zone="freezer" aria-live="polite"><p class="fridge-empty">Meals appear here when they arrive.</p></div>
+            <span class="fridge-label">Freezer</span>
+            <button type="button" class="fridge-door" aria-label="Open Mi refri"><span>Freezer</span></button>
+          </div>
+          <div class="fridge-comp fridge-main">
+            <div class="fridge-inside" data-zone="fridge" aria-live="polite"><p class="fridge-empty">Thawed meals wait here.</p></div>
+            <span class="fridge-label">Fridge · eat within 24 h</span>
+            <button type="button" class="fridge-door" aria-label="Open Mi refri"><span>Mi refri</span><b class="fridge-logo">SolubFood</b></button>
+          </div>
         </div>
-        <div class="orbit-side">
-        <div class="orbit-visual" aria-hidden="true">
-          <svg class="orbit-arc" viewBox="0 0 1000 1000"><circle class="band" cx="500" cy="500" r="470"/><circle class="line" cx="500" cy="500" r="430"/></svg>
-        <img class="orbit-plate" data-i="0" src="assets/img/dishes/pino.svg" alt="" width="400" height="400" draggable="false">
-        <img class="orbit-plate" data-i="1" src="assets/img/dishes/lomo.svg" alt="" width="400" height="400" draggable="false">
-        <img class="orbit-plate" data-i="2" src="assets/img/dishes/pastel.svg" alt="" width="400" height="400" draggable="false">
-        <img class="orbit-plate" data-i="3" src="assets/img/dishes/pabellon.svg" alt="" width="400" height="400" draggable="false">
-        <img class="orbit-plate" data-i="4" src="assets/img/dishes/asado.svg" alt="" width="400" height="400" draggable="false">
-          <span class="orbit-badge"><b>~38 g</b> protein*</span>
+      </div>
+      <div class="fridge-side">
+        <div class="fridge-stats">
+          <div><b data-stat="left">0</b><span>meals in your fridge</span></div>
+          <div><b data-stat="eaten">0</b><span>eaten this week</span></div>
+          <div><b data-stat="countries">0</b><span>countries tried</span></div>
         </div>
-        <div class="orbit-nav">
-          <button type="button" class="orbit-arrow" data-step="-1" aria-label="Previous dish"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <div class="orbit-thumbs"><button type="button" class="orbit-thumb" data-i="0" aria-label="Show Empanada de Pino" aria-current="true"><img src="assets/img/dishes/pino.svg" alt="" width="52" height="52"></button><button type="button" class="orbit-thumb" data-i="1" aria-label="Show Empanada de Lomo Saltado"><img src="assets/img/dishes/lomo.svg" alt="" width="52" height="52"></button><button type="button" class="orbit-thumb" data-i="2" aria-label="Show Pastel de Choclo"><img src="assets/img/dishes/pastel.svg" alt="" width="52" height="52"></button><button type="button" class="orbit-thumb" data-i="3" aria-label="Show Pabellón Criollo"><img src="assets/img/dishes/pabellon.svg" alt="" width="52" height="52"></button><button type="button" class="orbit-thumb" data-i="4" aria-label="Show Asado Mixto"><img src="assets/img/dishes/asado.svg" alt="" width="52" height="52"></button></div>
-          <span class="orbit-pager" aria-hidden="true"><b>01</b> / 05</span>
-          <button type="button" class="orbit-arrow" data-step="1" aria-label="Next dish"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <div class="passport">
+          <h3>Your passport</h3>
+          <p class="note">Every country you eat gets a stamp.</p>
+          <div class="stamps" id="passportStamps"><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div><div class="stamp">Next<br>country</div></div>
         </div>
+        <div class="fridge-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="fridgeToggle" aria-controls="miRefri" aria-expanded="false">Open Mi refri</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="fridgeRefill">Fill it again</button>
         </div>
-        <div class="orbit-slides">
-        <article class="orbit-slide is-active" id="dish-pino" data-i="0" role="group" aria-roledescription="slide" aria-label="1 of 5: Empanada de Pino">
-          <img class="orbit-slide-plate" src="assets/img/dishes/pino.svg" alt="" width="160" height="160" loading="lazy">
-          <div class="orbit-meta"><img src="assets/flags/cl.svg" alt="" width="28" height="21"><span>01 · Chile</span></div>
-          <h3 class="orbit-title"><b>Empanada</b> <span>de Pino</span></h3>
+        <p class="note">Demo: try "Move to fridge" and "Scan &amp; eat". Your own Mi refri opens with your first order.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CHEFS ============================ -->
+<section id="chefs" class="band">
+  <div class="wrap">
+    <div class="eyebrow">The chefs</div>
+    <h2 class="sec-title">Every plate has a chef. <em>Every chef has a story.</em></h2>
+    <p class="lead">Chefs on SolubFood cook what they love, from where they come from or where they learned it. We tell you who cooked it, whose recipe it is and why it matters.</p>
+    <article class="chef-card">
+      <div class="chef-photo"><img src="assets/img/benjamin-900.jpg" alt="Benjamín Arévalo, founding chef of SolubFood" width="900" height="1200" loading="lazy"></div>
+      <div class="chef-body">
+        <span class="chef-tag">Founding chef</span>
+        <h3 class="chef-name">Benjamín Arévalo</h3>
+        <p class="chef-meta"><img src="assets/flags/cl.svg" alt="" width="24" height="18">Founding chef · Chile</p>
+        <p class="lead">SolubFood presents its founding chef: the first chef to sell on SolubFood. He cooks Chilean food, and every plate comes with the story behind it. <span class="todo">[One line of his own story, to confirm with Benjamín]</span></p>
+        <a href="kitchen.html" class="btn btn-primary">Read his story</a>
+      </div>
+    </article>
+    <!-- The founding chef's plates on an orbit (scroll, arrows, thumbnails, keys or swipe).
+         Plates are hand-drawn sketches until the real food photos exist. Prices not set yet. -->
+    <div class="orbit" aria-roledescription="carousel" aria-labelledby="platesTitle">
+      <div class="orbit-pin">
+        <div class="orbit-stage">
+          <div class="orbit-grid">
+            <div class="orbit-head">
+              <h3 id="platesTitle">Benjamín's plates</h3>
+              <p class="note">The first plates on SolubFood. Every label says who cooked it, whose recipe it is and where it comes from.</p>
+            </div>
+            <div class="orbit-side">
+              <div class="orbit-visual" aria-hidden="true">
+                <svg class="orbit-arc" viewBox="0 0 1000 1000"><circle class="band" cx="500" cy="500" r="470"/><circle class="line" cx="500" cy="500" r="430"/></svg>
+          <img class="orbit-plate" data-i="0" src="assets/img/dishes/pino.svg" alt="" width="400" height="400" draggable="false">
+          <img class="orbit-plate" data-i="1" src="assets/img/dishes/pastel.svg" alt="" width="400" height="400" draggable="false">
+                <span class="orbit-photo-note">Sketch · real photo soon</span>
+              </div>
+              <div class="orbit-nav">
+                <button type="button" class="orbit-arrow" data-step="-1" aria-label="Previous plate"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <div class="orbit-thumbs"><button type="button" class="orbit-thumb" data-i="0" aria-label="Show Empanadas de Pino" aria-current="true"><img src="assets/img/dishes/pino.svg" alt="" width="50" height="50"></button><button type="button" class="orbit-thumb" data-i="1" aria-label="Show Pastel de Choclo"><img src="assets/img/dishes/pastel.svg" alt="" width="50" height="50"></button></div>
+                <span class="orbit-pager" aria-hidden="true"><b>01</b> / 02</span>
+                <button type="button" class="orbit-arrow" data-step="1" aria-label="Next plate"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+              </div>
+            </div>
+            <div class="orbit-slides">
+        <article class="orbit-slide is-active" id="dish-pino" data-i="0" role="group" aria-roledescription="slide" aria-label="1 of 2: Empanadas de Pino">
+          <img class="orbit-slide-plate" src="assets/img/dishes/pino.svg" alt="" width="120" height="120" loading="lazy">
+          <div class="orbit-meta"><img src="assets/flags/cl.svg" alt="" width="24" height="18"><span>Chile · Benjamín's plate</span></div>
+          <h4 class="orbit-title"><b>Empanadas</b> <span>de Pino</span></h4>
+          <p class="label-line">Cooked by <b>Benjamín Arévalo</b> · Recipe from <span class="todo">[TBC]</span> · <b>Chile</b></p>
           <p class="orbit-story">Chile's favourite empanada: beef, onion, egg and olive, baked until golden.</p>
-          <ul class="orbit-ben"><li>Baked, not fried</li><li>Hand-chopped beef</li><li>Microwave 2 min</li></ul>
-          <div class="orbit-card paper p-beige cut-2">
-            <div class="orbit-cook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Cooked by <b>[Cook's name]</b></span><span class="orbit-prot"><b>~38 g</b> protein*</span></div>
-            <div class="orbit-tabs" role="tablist" aria-label="Empanada de Pino">
+          <div class="orbit-card">
+            <div class="orbit-tabs" role="tablist" aria-label="Empanadas de Pino">
               <button type="button" role="tab" id="t-pino-o" aria-controls="p-pino-o" aria-selected="true">Overview</button>
-              <button type="button" role="tab" id="t-pino-i" aria-controls="p-pino-i" aria-selected="false" tabindex="-1">Ingredients</button>
+              <button type="button" role="tab" id="t-pino-i" aria-controls="p-pino-i" aria-selected="false" tabindex="-1">Allergens</button>
             </div>
             <dl class="orbit-panel" role="tabpanel" id="p-pino-o" aria-labelledby="t-pino-o">
               <div><dt>Inside</dt><dd>2 empanadas × 165 g (330 g)</dd></div>
-              <div><dt>Energy*</dt><dd>~920 kcal per pack</dd></div>
-              <div><dt>How to heat</dt><dd>Microwave 1 min 30 s, then rest 1 min.</dd></div>
+              <div><dt>How to heat</dt><dd>Microwave 1 min 30 s from thawed, then rest 1 min.</dd></div>
+              <div><dt>Keeps</dt><dd>Up to 2 months frozen. Once thawed in the fridge, eat within 24 hours. Do not refreeze.</dd></div>
             </dl>
             <dl class="orbit-panel" role="tabpanel" id="p-pino-i" aria-labelledby="t-pino-i" hidden>
-              <div><dt>Ingredients (draft)</dt><dd>Wheat flour, beef (35%), onion, egg, lard, butter, milk, black olives, raisins, paprika, cumin, oregano, salt.</dd></div>
-              <div><dt>Allergens (draft)</dt><dd>Wheat, Gluten, Egg, Milk.</dd></div>
+              <div><dt>Allergens</dt><dd class="allergens"><b>Wheat</b>, <b>gluten</b>, <b>egg</b>, <b>milk</b>. (draft)</dd></div>
+              <div><dt>Ingredients</dt><dd>Wheat flour, beef (35%), onion, egg, lard, butter, milk, black olives, raisins, paprika, cumin, oregano, salt. (draft)</dd></div>
             </dl>
           </div>
-          <div class="orbit-buy"><span class="product-price">AU$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-ink btn-sm">Notify me</a><a href="kitchen.html#pino" class="text-link">See the dish →</a></div>
+          <div class="orbit-buy"><span class="price">A$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-primary btn-sm" data-track="reserve_click" data-where="dish-pino">Reserve your number</a><a href="kitchen.html#pino" class="text-link">Read the story →</a></div>
         </article>
-        <article class="orbit-slide" id="dish-lomo" data-i="1" role="group" aria-roledescription="slide" aria-label="2 of 5: Empanada de Lomo Saltado">
-          <img class="orbit-slide-plate" src="assets/img/dishes/lomo.svg" alt="" width="160" height="160" loading="lazy">
-          <div class="orbit-meta"><img src="assets/flags/pe.svg" alt="" width="28" height="21"><span>02 · Perú</span></div>
-          <h3 class="orbit-title"><b>Empanada</b> <span>de Lomo Saltado</span></h3>
-          <p class="orbit-story">Peru's wok-tossed beef classic, folded into a baked empanada.</p>
-          <ul class="orbit-ben"><li>Wok-tossed beef</li><li>Baked, not fried</li><li>Microwave 2 min</li></ul>
-          <div class="orbit-card paper p-beige cut-2">
-            <div class="orbit-cook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Cooked by <b>[Cook's name]</b></span><span class="orbit-prot"><b>~34 g</b> protein*</span></div>
-            <div class="orbit-tabs" role="tablist" aria-label="Empanada de Lomo Saltado">
-              <button type="button" role="tab" id="t-lomo-o" aria-controls="p-lomo-o" aria-selected="true">Overview</button>
-              <button type="button" role="tab" id="t-lomo-i" aria-controls="p-lomo-i" aria-selected="false" tabindex="-1">Ingredients</button>
-            </div>
-            <dl class="orbit-panel" role="tabpanel" id="p-lomo-o" aria-labelledby="t-lomo-o">
-              <div><dt>Inside</dt><dd>2 empanadas × 165 g (330 g)</dd></div>
-              <div><dt>Energy*</dt><dd>~780 kcal per pack</dd></div>
-              <div><dt>How to heat</dt><dd>Microwave 1 min 30 s, then rest 1 min.</dd></div>
-            </dl>
-            <dl class="orbit-panel" role="tabpanel" id="p-lomo-i" aria-labelledby="t-lomo-i" hidden>
-              <div><dt>Ingredients (draft)</dt><dd>Wheat flour, beef (30%), red onion, tomato, potato, soy sauce, yellow chilli paste, lard, butter, milk, egg, coriander, garlic, cumin, vinegar.</dd></div>
-              <div><dt>Allergens (draft)</dt><dd>Wheat, Gluten, Soy, Egg, Milk.</dd></div>
-            </dl>
-          </div>
-          <div class="orbit-buy"><span class="product-price">AU$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-ink btn-sm">Notify me</a><a href="kitchen.html#lomo" class="text-link">See the dish →</a></div>
-        </article>
-        <article class="orbit-slide" id="dish-pastel" data-i="2" role="group" aria-roledescription="slide" aria-label="3 of 5: Pastel de Choclo">
-          <img class="orbit-slide-plate" src="assets/img/dishes/pastel.svg" alt="" width="160" height="160" loading="lazy">
-          <div class="orbit-meta"><img src="assets/flags/cl.svg" alt="" width="28" height="21"><span>03 · Chile</span></div>
-          <h3 class="orbit-title"><b>Pastel</b> <span>de Choclo</span></h3>
+        <article class="orbit-slide" id="dish-pastel" data-i="1" role="group" aria-roledescription="slide" aria-label="2 of 2: Pastel de Choclo">
+          <img class="orbit-slide-plate" src="assets/img/dishes/pastel.svg" alt="" width="120" height="120" loading="lazy">
+          <div class="orbit-meta"><img src="assets/flags/cl.svg" alt="" width="24" height="18"><span>Chile · Benjamín's plate</span></div>
+          <h4 class="orbit-title"><b>Pastel</b> <span>de Choclo</span></h4>
+          <p class="label-line">Cooked by <b>Benjamín Arévalo</b> · Recipe from <span class="todo">[TBC]</span> · <b>Chile</b></p>
           <p class="orbit-story">A Chilean summer bake: savoury beef and chicken underneath, a sweet corn crust on top.</p>
-          <ul class="orbit-ben"><li>Two meats</li><li>Sweet corn crust</li><li>Microwave 4 min</li></ul>
-          <div class="orbit-card paper p-beige cut-2">
-            <div class="orbit-cook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Cooked by <b>[Cook's name]</b></span><span class="orbit-prot"><b>~40 g</b> protein*</span></div>
+          <div class="orbit-card">
             <div class="orbit-tabs" role="tablist" aria-label="Pastel de Choclo">
               <button type="button" role="tab" id="t-pastel-o" aria-controls="p-pastel-o" aria-selected="true">Overview</button>
-              <button type="button" role="tab" id="t-pastel-i" aria-controls="p-pastel-i" aria-selected="false" tabindex="-1">Ingredients</button>
+              <button type="button" role="tab" id="t-pastel-i" aria-controls="p-pastel-i" aria-selected="false" tabindex="-1">Allergens</button>
             </div>
             <dl class="orbit-panel" role="tabpanel" id="p-pastel-o" aria-labelledby="t-pastel-o">
               <div><dt>Inside</dt><dd>1 portion · 400 g</dd></div>
-              <div><dt>Energy*</dt><dd>~600 kcal per pack</dd></div>
-              <div><dt>How to heat</dt><dd>Microwave 4 min, then rest 1 min.</dd></div>
+              <div><dt>How to heat</dt><dd>Microwave 4 min from thawed, then rest 1 min.</dd></div>
+              <div><dt>Keeps</dt><dd>Up to 2 months frozen. Once thawed in the fridge, eat within 24 hours. Do not refreeze.</dd></div>
             </dl>
             <dl class="orbit-panel" role="tabpanel" id="p-pastel-i" aria-labelledby="t-pastel-i" hidden>
-              <div><dt>Ingredients (draft)</dt><dd>Sweet corn, beef (21%), chicken (12%), onion, milk, butter, egg, black olives, basil, sugar, wheat flour, cumin, paprika, salt.</dd></div>
-              <div><dt>Allergens (draft)</dt><dd>Milk, Egg, Wheat, Gluten.</dd></div>
+              <div><dt>Allergens</dt><dd class="allergens"><b>Milk</b>, <b>egg</b>, <b>wheat</b>, <b>gluten</b>. (draft)</dd></div>
+              <div><dt>Ingredients</dt><dd>Sweet corn, beef (21%), chicken (12%), onion, milk, butter, egg, black olives, basil, sugar, wheat flour, cumin, paprika, salt. (draft)</dd></div>
             </dl>
           </div>
-          <div class="orbit-buy"><span class="product-price">AU$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-ink btn-sm">Notify me</a><a href="kitchen.html#pastel" class="text-link">See the dish →</a></div>
+          <div class="orbit-buy"><span class="price">A$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-primary btn-sm" data-track="reserve_click" data-where="dish-pastel">Reserve your number</a><a href="kitchen.html#pastel" class="text-link">Read the story →</a></div>
         </article>
-        <article class="orbit-slide" id="dish-pabellon" data-i="3" role="group" aria-roledescription="slide" aria-label="4 of 5: Pabellón Criollo">
-          <img class="orbit-slide-plate" src="assets/img/dishes/pabellon.svg" alt="" width="160" height="160" loading="lazy">
-          <div class="orbit-meta"><img src="assets/flags/ve.svg" alt="" width="28" height="21"><span>04 · Venezuela</span></div>
-          <h3 class="orbit-title"><b>Pabellón</b> <span>Criollo</span></h3>
-          <p class="orbit-story">Venezuela's national plate: shredded beef, black beans, white rice and sweet plantain.</p>
-          <ul class="orbit-ben"><li>Beef + black beans</li><li>Four parts, kept apart</li><li>Microwave 4 min</li></ul>
-          <div class="orbit-card paper p-beige cut-2">
-            <div class="orbit-cook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Cooked by <b>[Cook's name]</b></span><span class="orbit-prot"><b>~50 g</b> protein*</span></div>
-            <div class="orbit-tabs" role="tablist" aria-label="Pabellón Criollo">
-              <button type="button" role="tab" id="t-pabellon-o" aria-controls="p-pabellon-o" aria-selected="true">Overview</button>
-              <button type="button" role="tab" id="t-pabellon-i" aria-controls="p-pabellon-i" aria-selected="false" tabindex="-1">Ingredients</button>
             </div>
-            <dl class="orbit-panel" role="tabpanel" id="p-pabellon-o" aria-labelledby="t-pabellon-o">
-              <div><dt>Inside</dt><dd>1 plate · 450 g, in 4 parts</dd></div>
-              <div><dt>Energy*</dt><dd>~900 kcal per pack</dd></div>
-              <div><dt>How to heat</dt><dd>Microwave 3–4 min, then rest 1 min.</dd></div>
-            </dl>
-            <dl class="orbit-panel" role="tabpanel" id="p-pabellon-i" aria-labelledby="t-pabellon-i" hidden>
-              <div><dt>Ingredients (draft)</dt><dd>Rice, beef (31%), black beans, plantain, tomato, onion, capsicum, sunflower oil, garlic, brown sugar, cumin, annatto, salt.</dd></div>
-              <div><dt>Allergens (draft)</dt><dd>None of the major allergens.</dd></div>
-            </dl>
           </div>
-          <div class="orbit-buy"><span class="product-price">AU$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-ink btn-sm">Notify me</a><a href="kitchen.html#pabellon" class="text-link">See the dish →</a></div>
-        </article>
-        <article class="orbit-slide" id="dish-asado" data-i="4" role="group" aria-roledescription="slide" aria-label="5 of 5: Asado Mixto">
-          <img class="orbit-slide-plate" src="assets/img/dishes/asado.svg" alt="" width="160" height="160" loading="lazy">
-          <div class="orbit-meta"><img src="assets/flags/ar.svg" alt="" width="28" height="21"><span>05 · Argentina</span></div>
-          <h3 class="orbit-title"><b>Asado</b> <span>Mixto</span></h3>
-          <p class="orbit-story">An Argentine Sunday asado: three meats off the grill, with chimichurri on the side.</p>
-          <ul class="orbit-ben"><li>3 meats: beef, chorizo, chicken</li><li>Chimichurri made in-house</li><li>Microwave 4 min</li></ul>
-          <div class="orbit-card paper p-beige cut-2">
-            <div class="orbit-cook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Cooked by <b>[Cook's name]</b></span><span class="orbit-prot"><b>~65 g</b> protein*</span></div>
-            <div class="orbit-tabs" role="tablist" aria-label="Asado Mixto">
-              <button type="button" role="tab" id="t-asado-o" aria-controls="p-asado-o" aria-selected="true">Overview</button>
-              <button type="button" role="tab" id="t-asado-i" aria-controls="p-asado-i" aria-selected="false" tabindex="-1">Ingredients</button>
-            </div>
-            <dl class="orbit-panel" role="tabpanel" id="p-asado-o" aria-labelledby="t-asado-o">
-              <div><dt>Inside</dt><dd>1 plate · 465 g + 30 ml chimichurri</dd></div>
-              <div><dt>Energy*</dt><dd>~950 kcal per pack</dd></div>
-              <div><dt>How to heat</dt><dd>Take out the chimichurri pot. Microwave 3–4 min, then rest 1 min.</dd></div>
-            </dl>
-            <dl class="orbit-panel" role="tabpanel" id="p-asado-i" aria-labelledby="t-asado-i" hidden>
-              <div><dt>Ingredients (draft)</dt><dd>Beef flank (36%), chicken thigh (26%), chorizo (pork, beef, salt, spices), rice, tomato, red onion, capsicum, vinegar, butter, parsley, sunflower oil, garlic, oregano, chilli.</dd></div>
-              <div><dt>Allergens (draft)</dt><dd>Milk.</dd></div>
-            </dl>
-          </div>
-          <div class="orbit-buy"><span class="product-price">AU$ <span>[TBC]</span></span><a href="#waitlist" class="btn btn-ink btn-sm">Notify me</a><a href="kitchen.html#asado" class="text-link">See the dish →</a></div>
-        </article>
         </div>
       </div>
     </div>
-  </div>
-  <div class="wrap orbit-foot">
-    <p class="shop-note">*Protein and energy are estimates per pack; the final figures come from the nutrition panel. Prices coming soon.</p>
-    <a href="kitchen.html#menu" class="btn btn-pink">See the full menu →</a>
+    <div class="more-chefs">
+      <p><b>More chefs coming in 2027.</b></p>
+      <a href="join.html" class="text-link" data-track="apply_click" data-where="chefs">Do you cook? Apply as a chef →</a>
+    </div>
   </div>
 </section>
 
-<!-- torn paper: masa → rojo strip → waitlist (rosa) -->
-<div class="edge flip" style="--from: var(--beige); --mid: var(--red); --to: var(--pink);" aria-hidden="true">
-  <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
-    <path class="e-mid" d="M0 30 L60 36 L130 22 L210 38 L290 25 L380 40 L450 24 L540 35 L620 20 L700 37 L790 26 L860 39 L950 22 L1030 35 L1110 24 L1200 32 V100 H0 Z"/>
-    <path class="e-to" d="M0 58 L80 50 L150 63 L240 51 L320 66 L400 53 L490 62 L570 49 L660 64 L740 52 L830 61 L910 48 L1000 63 L1080 51 L1150 60 L1200 53 V100 H0 Z"/>
-  </svg>
-</div>
-
-<!-- ============================ WAITLIST ============================ -->
-<section id="waitlist" class="waitlist">
+<!-- ============================ FOUNDING MEMBERS (waitlist) ============================ -->
+<section id="waitlist" class="band band-cream">
   <div class="wrap waitlist-row">
-    <div class="waitlist-copy">
-      <div class="eyebrow">Founding Members · first 250 only</div>
-      <h2 class="wl-title">
-        <span class="strip paper p-ink tape-l" style="--rot:-2deg">Be the first</span>
-        <span class="strip paper p-beige cut-2" style="--rot:1.5deg">to taste</span>
-        <span class="strip paper p-red wide cut-3" style="--rot:-1deg">Latin America</span>
-        <span class="strip paper p-beige narrow" style="--rot:2deg">on the Gold Coast.</span>
-      </h2>
-      <p class="wl-lead">Join free in 30 seconds. The first 250 members become Founding Members of SolubFood.</p>
-      <ul class="wl-perks">
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>A first taste of our home-style Latin food</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Free invites to Latin tasting nights</li>
+    <div>
+      <div class="eyebrow">Founding members · #1 to #100</div>
+      <h2 class="sec-title">Be one of the <em>first 100.</em></h2>
+      <p class="lead">Reserve your founding number for A$5, credited to your first order. Members get each weekly drop 24 hours early and vote for the next dishes.</p>
+      <ul class="perks">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your own founding number, from #1 to #100</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Each weekly drop, 24 hours early</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>A vote on the next dishes</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>A$5 back as credit on your first order</li>
       </ul>
-
-      <form class="wl-form paper p-beige tape" id="waitlistForm" action="https://formsubmit.co/ajax/9db1dd62560dc0a344859f22e210ae98" method="POST" novalidate aria-describedby="wlFine">
-        <div class="wl-fields">
-          <div class="field"><label for="wl-name">Name</label><input id="wl-name" name="name" type="text" placeholder="Your first name" required autocomplete="given-name"></div>
-          <div class="field"><label for="wl-email">Email</label><input id="wl-email" name="email" type="email" placeholder="you@email.com" required autocomplete="email" inputmode="email"></div>
-          <button type="submit" class="btn btn-ink">Join free</button>
+      <div class="counters">
+        <div class="counter" data-counter="founding"><b>[X]</b> of 100 founding numbers left<div class="bar"><i></i></div></div>
+        <div class="counter" data-counter="tastings"><b>[X]</b> of 20 free tastings left <span class="note">(first 20 sign-ups only)</span><div class="bar"><i></i></div></div>
+      </div>
+      <p class="no-sub">No subscription. No automatic charges.</p>
+      <p class="note">Founding numbers open on 1 February 2027. The first weekly drop is in March 2027.</p>
+    </div>
+    <div>
+      <div class="done-card" id="reservedThanks" hidden>
+        <h3>Payment received.</h3>
+        <p>Your founding number is locked in. We'll send it to you by WhatsApp. Your A$5 is credited to your first order.</p>
+      </div>
+      <form class="form-card" id="waitlistForm" action="https://formsubmit.co/ajax/9db1dd62560dc0a344859f22e210ae98" method="POST" novalidate>
+        <div class="fields">
+          <div class="field"><label for="wl-name">Name</label><input id="wl-name" name="name" type="text" required autocomplete="given-name"></div>
+          <div class="field"><label for="wl-wa">WhatsApp</label><input id="wl-wa" name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+61 4xx xxx xxx"></div>
+          <div class="field"><label for="wl-email">Email <span class="hint">(optional, for your receipt)</span></label><input id="wl-email" name="email" type="email" autocomplete="email" inputmode="email"></div>
+          <div class="field"><label for="wl-suburb">Suburb</label><input id="wl-suburb" name="suburb" type="text" required autocomplete="address-level2" placeholder="e.g. Southport"></div>
+          <div class="field"><label for="wl-country">Country you're from</label><input id="wl-country" name="country" type="text" required list="countryOptions" autocomplete="country-name"><datalist id="countryOptions"></datalist></div>
+          <fieldset class="field"><legend>Student or worker?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="occupation" value="Student" required>Student</label>
+              <label class="choice"><input type="radio" name="occupation" value="Worker">Worker</label>
+              <label class="choice"><input type="radio" name="occupation" value="Both">Both</label>
+            </div>
+          </fieldset>
+          <div class="field full"><label for="wl-allergies">Allergies <span class="hint">(optional)</span></label><input id="wl-allergies" name="allergies" type="text" placeholder="e.g. peanuts, gluten, none"></div>
+          <label class="check-row full"><input type="checkbox" name="tasting" value="yes"><span>I'd like one of the 20 free tastings (first 20 sign-ups only).</span></label>
+          <label class="check-row full"><input type="checkbox" name="updates" value="yes"><span>Send me the weekly drop and news by WhatsApp or email.</span></label>
         </div>
-        <label class="consent-row">
-          <input type="checkbox" name="marketingConsent" value="yes">
-          <span>Yes, email me about new stories and events.</span>
-        </label>
-        <input type="hidden" name="source" value="website-waitlist">
-        <input type="hidden" name="ref" value="">
-        <input type="hidden" name="utm_source" value="">
-        <input type="hidden" name="utm_medium" value="">
-        <input type="hidden" name="utm_campaign" value="">
-        <input type="hidden" name="timestamp" value="">
-        <input type="hidden" name="_subject" value="New SolubFood waitlist signup">
+        <input type="hidden" name="source" value="website-founding">
+        <input type="hidden" name="_subject" value="New SolubFood founding member">
+        <input type="hidden" name="variant" value=""><input type="hidden" name="ref" value=""><input type="hidden" name="utm_source" value=""><input type="hidden" name="utm_medium" value=""><input type="hidden" name="utm_campaign" value=""><input type="hidden" name="timestamp" value="">
         <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <p class="form-fine" id="wlFine">We'll only use this to contact you about SolubFood. Leave any time. <a href="privacy.html">Privacy Policy</a></p>
-        <p class="form-status" role="status" aria-live="polite" data-status></p>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-track="reserve_click" data-where="form">Reserve your founding number</button>
+          <p class="fine">Next step: pay A$5 to lock your number. It is credited to your first order. <span class="todo">[Refund terms for the A$5: to confirm]</span> · <a href="privacy.html">Privacy</a></p>
+          <p class="form-status" data-status role="status" aria-live="polite"></p>
+        </div>
       </form>
-      <p class="form-status done paper p-beige" role="status" aria-live="polite" id="waitlistDone" hidden></p>
-    </div>
-
-    <!-- SolubCard: the card every SolubFood account gets. Front = the member's country, back = the same for
-         everyone. Preview only until accounts exist (nothing chosen here is saved). Engine: memberBadge() in site.js. -->
-    <div class="solubcard" aria-label="SolubCard preview">
-      <div class="solubcard-label"><span class="ly-cap">SolubCard</span> · your member card</div>
-    <div class="lanyard" id="memberBadge">
-      <canvas aria-hidden="true"></canvas>
-      <div class="ly-card" role="button" tabindex="0" aria-pressed="false" aria-label="SolubCard. Drag to swing it, press Enter to flip it over.">
-        <div class="ly-clip" aria-hidden="true"></div>
-        <div class="ly-inner">
-          <div class="ly-face ly-front">
-            <img class="ly-art" id="lyArt" alt="" width="240" height="360">
-            <span class="ly-flag" id="lyFlag" aria-hidden="true"></span>
-            <div class="ly-text">
-              <div class="ly-from" id="lyFrom">Your country</div>
-              <div class="ly-name" id="lyName">[Your Name]</div>
-            </div>
-          </div>
-          <div class="ly-face ly-back">
-            <div class="ly-story">This is<br>your story</div>
-            <div class="ly-rule" aria-hidden="true"></div>
-            <div class="ly-community">We are the<br>community.</div>
-            <div class="ly-bottom"><span class="ly-cap">SolubFood</span><span class="ly-cap ly-coords">−28.01° · 153.40°</span></div>
-          </div>
-        </div>
+      <div class="done-card" id="waitlistDone" hidden>
+        <h3>You're on the list.</h3>
+        <p>Last step: pay A$5 to lock your founding number. It comes back as credit on your first order. No subscription, no automatic charges.</p>
+        <a class="btn btn-primary" id="reservePay" href="#" data-track="reserve_pay_click">Pay A$5 and lock my number</a>
+        <p class="note" id="reserveWaiting" hidden>Nothing has been charged. We'll send you the payment link by WhatsApp when it opens.</p>
       </div>
-    </div>
-      <div class="solubcard-controls">
-        <div class="field ly-country">
-          <label for="lyCountry">Try it with your country</label>
-          <select id="lyCountry" aria-controls="memberBadge">
-            <option value="">Choose your country</option>
-          </select>
-        </div>
-        <button type="button" class="btn btn-ink ly-flip" aria-pressed="false" aria-controls="memberBadge">Show back</button>
-      </div>
-      <p class="member-note">[Preview: SolubCards come with SolubFood accounts. Your country and name will come from your account. Nothing you pick here is saved.]</p>
     </div>
   </div>
 </section>
 
-
-
-<div class="edge flip" style="--from: var(--pink); --mid: var(--beige); --to: var(--red);" aria-hidden="true">
-  <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
-    <path class="e-mid" d="M0 30 L60 36 L130 22 L210 38 L290 25 L380 40 L450 24 L540 35 L620 20 L700 37 L790 26 L860 39 L950 22 L1030 35 L1110 24 L1200 32 V100 H0 Z"/>
-    <path class="e-to" d="M0 58 L80 50 L150 63 L240 51 L320 66 L400 53 L490 62 L570 49 L660 64 L740 52 L830 61 L910 48 L1000 63 L1080 51 L1150 60 L1200 53 V100 H0 Z"/>
-  </svg>
-</div>
-
-<!-- ============================ CULTURE (Latin American culture: films, manifesto and the dictionary) ============================ -->
-<section id="culture" aria-labelledby="cultureTitle">
-  <span id="origins" aria-hidden="true"></span><!-- keeps old #origins links working -->
-  <div class="culture-film band on-dark">
-    <div class="wrap">
-      <div class="eyebrow">Culture</div>
-      <h2 class="sec-title" id="cultureTitle">
-        <span class="strip paper p-beige tape-l" style="--rot:-1.2deg">Latin America,</span>
-        <span class="strip paper p-ink wide cut-3" style="--rot:1.4deg">up close.</span>
-      </h2>
-      <h3 class="sub-title">Filmed where it's lived.</h3>
-      <p class="band-lead">We travel across Latin America to meet the people, the places and the food behind it all, and we film them with their consent. Real over perfect.</p>
-      <div class="culture-top">
-        <div class="manifesto-video paper p-ink tape">
-          <div class="play-dot" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#1A1714"><path d="M8 5v14l11-7z"></path></svg></div>
-          <div class="lbl">Our manifesto — trailer</div>
-          <div class="ph">[Video goes here]</div>
-        </div>
-        <blockquote class="manifesto-quote paper p-pink cut-2 tape-r">
-          <p>&ldquo;Food is just the surface. What it really means is disconnecting, stepping into another reality of comfort. A shared story.&rdquo;</p>
-          <cite>— The SolubFood manifesto</cite>
-        </blockquote>
-      </div>
-      <div class="episode-grid">
-        <article class="episode-card paper p-beige tape lift">
-          <div class="episode-still">[Still — Antofagasta]</div>
-          <div class="episode-tag">Episode 01 · Chile</div>
-          <h3 class="episode-title">Antofagasta: the desert by the sea</h3>
-          <div class="episode-status">Coming soon</div>
-        </article>
-        <article class="episode-card paper p-beige tape-l lift">
-          <div class="episode-still">[Still — Punta Arenas]</div>
-          <div class="episode-tag">Episode 02 · Chile</div>
-          <h3 class="episode-title">Punta Arenas: the far south</h3>
-          <div class="episode-status">Coming soon</div>
-        </article>
-        <article class="episode-card paper p-beige tape lift">
-          <div class="episode-still">[Still — Argentina]</div>
-          <div class="episode-tag">Episode 03 · Argentina</div>
-          <h3 class="episode-title">Argentina: the kiosko on every corner</h3>
-          <div class="episode-status">Coming soon</div>
-        </article>
-      </div>
-      <div class="culture-actions">
-        <a href="#waitlist" class="btn btn-beige">Join the waitlist (free)</a>
-        <a href="https://www.instagram.com/solubfood/" target="_blank" rel="noopener noreferrer" class="text-link">Follow the trip on Instagram →</a>
-      </div>
+<!-- ============================ APPLY AS A CHEF ============================ -->
+<section id="cook" class="band band-ink">
+  <div class="wrap apply-row">
+    <div>
+      <div class="eyebrow">For chefs</div>
+      <h2 class="sec-title">Cook your story with us.</h2>
+      <p class="lead">Cook in a licensed kitchen, tell the story behind your food and get paid per plate. We handle the kitchen rules, food safety, packaging, delivery and customers.</p>
+      <p style="margin-top:22px"><a href="join.html" class="btn btn-primary" data-track="apply_click" data-where="home">Apply as a chef</a></p>
     </div>
-  </div>
-  <!-- Culture: the space below the films is intentionally empty for now (next Culture content goes here). -->
-</section>
-
-<div class="edge" style="--from: var(--red); --mid: var(--beige); --to: var(--pink);" aria-hidden="true">
-  <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
-    <path class="e-mid" d="M0 30 L60 36 L130 22 L210 38 L290 25 L380 40 L450 24 L540 35 L620 20 L700 37 L790 26 L860 39 L950 22 L1030 35 L1110 24 L1200 32 V100 H0 Z"/>
-    <path class="e-to" d="M0 58 L80 50 L150 63 L240 51 L320 66 L400 53 L490 62 L570 49 L660 64 L740 52 L830 61 L910 48 L1000 63 L1080 51 L1150 60 L1200 53 V100 H0 Z"/>
-  </svg>
-</div>
-
-<!-- ============================ EVENTS ============================ -->
-<section id="events" class="events band">
-  <div class="wrap">
-    <div class="events-card paper p-beige tape">
-      <div>
-        <div class="eyebrow">Events</div>
-        <h2 class="sec-title">
-          <span class="strip paper p-ink" style="--rot:-1deg">Latin nights,</span>
-          <span class="strip paper p-pink cut-2" style="--rot:1.2deg">now and then.</span>
-        </h2>
-        <p>Free Latin tasting nights with home cooks from the Gold Coast's Latin community. Only for waitlist members, and the first 250 Founding Members hear first. We only announce a night once it's confirmed.</p>
-      </div>
-      <a href="#waitlist" class="btn btn-ink">Get event invites</a>
-    </div>
-  </div>
-</section>
-
-<div class="edge flip" style="--from: var(--pink); --mid: var(--red); --to: var(--beige);" aria-hidden="true">
-  <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
-    <path class="e-mid" d="M0 30 L60 36 L130 22 L210 38 L290 25 L380 40 L450 24 L540 35 L620 20 L700 37 L790 26 L860 39 L950 22 L1030 35 L1110 24 L1200 32 V100 H0 Z"/>
-    <path class="e-to" d="M0 58 L80 50 L150 63 L240 51 L320 66 L400 53 L490 62 L570 49 L660 64 L740 52 L830 61 L910 48 L1000 63 L1080 51 L1150 60 L1200 53 V100 H0 Z"/>
-  </svg>
-</div>
-
-<!-- ============================ OUR VISION ============================ -->
-<section id="vision" class="vision band">
-  <div class="wrap">
-    <div class="eyebrow">Our Vision</div>
-    <h2 class="sec-title">
-      <span class="strip paper p-pink tape-l" style="--rot:-1.4deg">A home,</span>
-      <span class="strip paper p-ink wide cut-2" style="--rot:1.2deg">far from home.</span>
-    </h2>
-    <p class="band-lead">SolubFood exists so Australians can live Latin culture as it really is (visible, trusted, modern and built by its community, not a stereotype) and so Latin Americans on the Gold Coast feel at home.</p>
-
-    <div class="vision-row">
-      <figure class="founder-card paper p-beige tape lift">
-        <div class="founder-media">
-          <img src="assets/img/benjamin.jpg" alt="Benjamin Arevalo, founder of SolubFood" width="1728" height="2304" loading="lazy">
-          <button type="button" class="founder-play" id="heroPlayBtn" aria-label="Play the SolubFood introduction video" aria-describedby="heroVideoNote">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="#1A1714" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-          </button>
-          <div class="founder-cap">
-            <div class="w">Watch · 1 min</div>
-            <div class="t">Meet SolubFood</div>
-            <div class="b">With Benjamin &amp; Gibril · Chile, Argentina &amp; the Gold Coast</div>
-          </div>
-        </div>
-        <figcaption id="heroVideoNote" aria-live="polite">[Sketch] Intro video lands January 2027 · filmed in Antofagasta, Punta Arenas, Argentina &amp; the Gold Coast</figcaption>
-      </figure>
-
-      <div class="vision-text">
-        <!-- PROVISIONAL: proposed text for the founders to rewrite in their own words. It only restates what the site already says. -->
-        <div class="draft-note paper p-pink tape-r">
-          <span class="draft-badge">Draft · provisional text</span>
-          <p>SolubFood started with a simple feeling: that the food and rituals of home can travel. One ocean sits between Latin America and the Gold Coast, and we want to make it feel smaller.</p>
-          <p>We do it with home-style food cooked by people with names and stories, with films made where that culture is lived, and with nights around the same table. Real over perfect.</p>
-        </div>
-        <div class="vision-quote paper p-ink">
-          <p>&ldquo;We don't just sell food. We sell a feeling from the other side of the world.&rdquo;</p>
-          <div class="founders">
-            <div class="founder-avatar" title="Gibril's photo goes here" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7"></path></svg>
-            </div>
-            <div>
-              <div class="founder-names">Benjamin Arevalo &amp; Gibril</div>
-              <div class="founder-role">Founder &amp; co-founder (marketing) · Gold Coast · [Gibril's photo goes here]</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="values-grid">
-      <div class="value paper p-pink tape lift"><div class="kicker">HOGAR</div><h3>Home</h3><p>The flavours and rituals that make you feel you never left.</p></div>
-      <div class="value paper p-beige lift"><div class="kicker">INDEPENDENCIA</div><h3>Independence</h3><p>Our cooks and partners keep their own name, their own story and their own way of doing things.</p></div>
-      <div class="value paper p-ink tape-r lift"><div class="kicker">FAMILIARIDAD</div><h3>Familiarity</h3><p>Twenty countries, one community. Different accents, the same table.</p></div>
-      <div class="value paper p-beige lift"><div class="kicker">SIMPLICIDAD</div><h3>Simplicity</h3><p>Easy to find, easy to buy, easy to share. No passport needed.</p></div>
-    </div>
+    <ul class="we-handle" aria-label="We handle">
+      <li>Kitchen rules</li><li>Food safety</li><li>Packaging</li><li>Delivery</li><li>Customers</li><li>You: the food and its story</li>
+    </ul>
   </div>
 </section>
 
 <!-- ============================ FAQ ============================ -->
-<div class="edge flip" style="--from: var(--beige); --mid: var(--ink); --to: var(--pink);" aria-hidden="true">
-  <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
-    <path class="e-mid" d="M0 30 L60 36 L130 22 L210 38 L290 25 L380 40 L450 24 L540 35 L620 20 L700 37 L790 26 L860 39 L950 22 L1030 35 L1110 24 L1200 32 V100 H0 Z"/>
-    <path class="e-to" d="M0 58 L80 50 L150 63 L240 51 L320 66 L400 53 L490 62 L570 49 L660 64 L740 52 L830 61 L910 48 L1000 63 L1080 51 L1150 60 L1200 53 V100 H0 Z"/>
-  </svg>
-</div>
-<section id="faq" class="faq band">
+<section id="faq" class="band">
   <div class="wrap">
-    <h2 class="sec-title"><span class="strip paper p-ink tape-l" style="--rot:-1deg">Questions.</span></h2>
-    <div class="faq-grid">
-      <div class="faq-item"><h3>What is SolubFood?</h3><p>A Latin brand from the Gold Coast. We share the food and culture of Latin America: home-style food from local Latin cooks, stories filmed where they're lived, and Latin nights.</p></div>
-      <div class="faq-item"><h3>Who cooks the food?</h3><p>Latin cooks who live on the Gold Coast. Every dish carries the name of the person who made it. Meet them in the <a href="kitchen.html">Kitchen</a>.</p></div>
-      <div class="faq-item"><h3>When do you start?</h3><p>We're planning to start in 2027 on the Gold Coast. Members hear first, and the first 250 taste the food first.</p></div>
-      <div class="faq-item"><h3>I cook Latin food. Can I join?</h3><p>Yes. Tell us about your food in <a href="join.html">Join Us</a>. Every dish has to come from a licensed kitchen and be labelled to Australian food standards.</p></div>
-      <div class="faq-item"><h3>How much will it cost?</h3><p>Prices come with the launch. Members see them first.</p></div>
-      <div class="faq-item"><h3>Is joining the waitlist free?</h3><p>Yes. It's just your name and email, and you can leave any time.</p></div>
+    <div class="eyebrow">Questions</div>
+    <h2 class="sec-title">Good to know.</h2>
+    <div class="faq-list">
+      <details><summary>Is it a subscription?</summary><p>No. You order when you want. No automatic charges.</p></details>
+      <details><summary>How is it delivered?</summary><p>Frozen, by our team, on fixed days by area. A$5 on the coast, A$8 further out. <span class="todo">[which suburbs are which: TBC]</span></p></details>
+      <details><summary>How long does it last?</summary><p>Up to 2 months frozen. Once thawed in the fridge, eat within 24 hours. Don't refreeze.</p></details>
+      <details><summary>Where is it cooked?</summary><p>In a licensed commercial kitchen in Gold Coast.</p></details>
+      <details><summary>What about allergens?</summary><p>Every label lists them in bold.</p></details>
+      <details><summary>When does it start?</summary><p>Founding numbers open on 1 February 2027. The first weekly drop is in March 2027.</p></details>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="assets/img/solubfood-logo.svg" alt="SolubFood" width="72" height="72">
-        <p class="tag">Real over perfect.</p>
-        <p>Latin America, at home on the Gold Coast.</p>
+      <div>
+        <a href="index.html" class="site-logo" aria-label="SolubFood, home">Solub<i>Food</i></a>
+        <p class="footer-tag">Your week, sorted. Food from your country, ready in your fridge.</p>
       </div>
       <nav class="footer-col" aria-label="Footer">
         <div class="title">Explore</div>
-        <a href="kitchen.html">Kitchen</a>
-        <a href="#culture">Culture</a>
-        <a href="#events">Events</a>
-        <a href="join.html">Join Us</a>
-        <a href="#vision">Our Vision</a>
-        <a href="about.html">About us</a>
-      </nav>
-      <nav class="footer-col" aria-label="Legal">
-        <div class="title">Legal</div>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="tickets.html">Event Ticket Terms</a>
-        <a href="cancel.html">Cancel my membership</a>
+        <a href="#how">How it works</a>
+        <a href="kitchen.html">Our founding chef</a>
+        <a href="join.html">Apply as a chef</a>
+        <a href="about.html">About</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
       <div class="footer-col">
         <div class="title">Contact</div>
         <a href="mailto:hello@teamsolub.com">hello@teamsolub.com</a>
-        <a href="https://www.instagram.com/solubfood/" target="_blank" rel="noopener noreferrer">Instagram @solubfood</a>
+        <a href="https://www.instagram.com/solubfood/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span>TikTok <span class="todo">[link TBC]</span></span>
+        <span>WhatsApp <span class="todo">[number TBC]</span></span>
       </div>
     </div>
-    <p class="footer-bottom">ABN 71 700 489 661 · © <span id="footerYear"></span> SolubFood</p>
+    <p class="footer-bottom">SolubFood, Gold Coast, Australia · ABN 71 700 489 661 · © <span id="footerYear"></span></p>
   </div>
 </footer>
 
